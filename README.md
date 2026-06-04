@@ -4,16 +4,16 @@ Aplikasi manajemen keuangan personal untuk mencatat, mengategorikan, dan memvisu
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 1. **CRUD System (Create, Read, Update, Delete):** Menambah, melihat, mengedit, dan menghapus data pengeluaran secara real-time.
 2. **Data Visualizer (Pie Chart):** Grafik lingkaran dinamis yang otomatis terupdate berdasarkan proporsi kategori pengeluaran.
-3. **Sorting Expense:** Fitur untuk mengurutkan daftar pengeluaran berdasarkan nominal (terbesar/terkecil) atau tanggal input.
+3. **Sorting Expense:** Fitur untuk mengurutkan daftar pengeluaran berdasarkan kategori pengeluaran.
 4. **Dark Mode Toggle:** Perpindahan tema visual (terang/gelap) yang responsif menggunakan CSS Variables.
 
 ---
 
-## 🛠️ Keahlian & Teknologi (Skills Showcase)
+## Keahlian & Teknologi (Skills Showcase)
 
 Proyek ini menggunakan arsitektur minimalis **1 File per Teknologi** untuk membuktikan pemahaman mendalam terhadap dasar arsitektur web:
 
@@ -26,7 +26,7 @@ Proyek ini menggunakan arsitektur minimalis **1 File per Teknologi** untuk membu
 
 ---
 
-## 📁 Struktur File
+## Struktur File
 
 ```bash
 ├── index.html          # Markup & UI utama
